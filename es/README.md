@@ -4,6 +4,10 @@
 
 142 casos de Murdoku para imprimir, desde un 4×4 de calentamiento hasta tableros de 12×12 que resisten mucho tiempo. Cada caso viene en un PDF a color y otro en blanco y negro, con la escena del crimen, los sospechosos y todas sus pistas en una sola página, y una solución aparte que puedes dejar boca abajo.
 
+<!-- all-in-one -->
+**Los 142 casos en un solo PDF:** [Color](../all-in-one/es-color.pdf?raw=true) (12 MB) · [B/N](../all-in-one/es-black-and-white.pdf?raw=true) (11 MB) · [Solución](../all-in-one/es-solutions.pdf?raw=true) (22 MB)
+<!-- /all-in-one -->
+
 ## Murdoku fáciles para imprimir (44)
 
 Tableros pequeños y pistas directas: el punto de partida ideal, para una clase o para la primera noche de acertijos. Los dos casos tutoriales explican las reglas en un tablero diminuto.

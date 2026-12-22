@@ -4,6 +4,10 @@
 
 142 enquêtes Murdoku à imprimer, d’un 4×4 pour s’échauffer à des grilles de 12×12 qui résistent longtemps. Chaque enquête existe en PDF couleur et en PDF noir et blanc, avec la scène du crime, les suspects et tous leurs indices sur une seule page, plus une solution à part que vous pouvez garder face cachée.
 
+<!-- all-in-one -->
+**Les 142 enquêtes en un seul PDF :** [Couleur](../all-in-one/fr-color.pdf?raw=true) (12 MB) · [N&B](../all-in-one/fr-black-and-white.pdf?raw=true) (11 MB) · [Solution](../all-in-one/fr-solutions.pdf?raw=true) (22 MB)
+<!-- /all-in-one -->
+
 ## Murdoku faciles à imprimer (44)
 
 Petites grilles et indices directs : le bon point de départ, pour une classe comme pour une première soirée d’énigmes. Les deux enquêtes tutoriels présentent les règles sur une toute petite grille.

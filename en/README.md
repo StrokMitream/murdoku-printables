@@ -4,6 +4,10 @@
 
 142 Murdoku cases to print, from a 4×4 warm-up to 12×12 boards that hold out for a long time. Each case comes as a colour PDF and a black & white PDF with the crime scene, the suspects and all their clues on one page, plus a separate solution you can keep face down.
 
+<!-- all-in-one -->
+**All 142 cases in one PDF:** [Colour](../all-in-one/en-color.pdf?raw=true) (12 MB) · [B&W](../all-in-one/en-black-and-white.pdf?raw=true) (11 MB) · [Solution](../all-in-one/en-solutions.pdf?raw=true) (22 MB)
+<!-- /all-in-one -->
+
 ## Easy printable Murdoku (44)
 
 Small boards and direct clues — the place to start, and the right pick for a classroom or a first puzzle night. The two tutorial cases walk through the rules on a tiny board.

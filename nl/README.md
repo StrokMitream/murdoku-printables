@@ -4,6 +4,10 @@
 
 142 Murdoku-zaken om af te drukken, van een opwarmertje van 4×4 tot borden van 12×12 die lang standhouden. Elke zaak is er als pdf in kleur en als pdf in zwart-wit, met de plaats delict, de verdachten en al hun aanwijzingen op één pagina, plus een aparte oplossing die u omgekeerd kunt laten liggen.
 
+<!-- all-in-one -->
+**Alle 142 zaken in één pdf:** [Kleur](../all-in-one/nl-color.pdf?raw=true) (12 MB) · [Z/W](../all-in-one/nl-black-and-white.pdf?raw=true) (11 MB) · [Oplossing](../all-in-one/nl-solutions.pdf?raw=true) (22 MB)
+<!-- /all-in-one -->
+
 ## Makkelijke Murdoku om te printen (44)
 
 Kleine borden en directe aanwijzingen — de plek om te beginnen, en de juiste keuze voor een klas of een eerste puzzelavond. De twee tutorialzaken lopen op een piepklein bord door de regels.

@@ -4,6 +4,10 @@
 
 142 Murdoku-Fälle zum Ausdrucken, vom 4×4-Einstieg bis zu 12×12-Brettern, die lange standhalten. Jeder Fall kommt als Farb-PDF und als Schwarz-Weiß-PDF — Tatort, Verdächtige und alle Hinweise auf einer Seite — dazu eine eigene Lösungsseite, die du verdeckt liegen lassen kannst.
 
+<!-- all-in-one -->
+**Alle 142 Fälle in einem PDF:** [Farbe](../all-in-one/de-color.pdf?raw=true) (12 MB) · [S/W](../all-in-one/de-black-and-white.pdf?raw=true) (11 MB) · [Lösung](../all-in-one/de-solutions.pdf?raw=true) (22 MB)
+<!-- /all-in-one -->
+
 ## Leichte Murdoku zum Ausdrucken (44)
 
 Kleine Bretter und direkte Hinweise — der richtige Einstieg, für die Schulklasse wie für den ersten Rätselabend. Die zwei Tutorial-Fälle führen auf einem winzigen Brett durch die Regeln.
